@@ -1,0 +1,51 @@
+<svg width="840" height="112" viewBox="0 0 840 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AutoPreventivo neuro-symbolic pricing pipeline: Italian free-text to LLM Intent to C# Pricing to Itemised Quote">
+  <rect x="0.5" y="0.5" width="839" height="111" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="28" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#6e7781" letter-spacing="0.8">AUTOPREVENTIVO · NEURO-SYMBOLIC PRICING PIPELINE</text>
+
+  <g transform="translate(28, 40)">
+    <rect x="0" y="0" width="166" height="52" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <text x="16" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#6e7781">01 · INPUT</text>
+    <text x="16" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#1f2328">Italian free-text</text>
+
+    <line x1="168" y1="26" x2="206" y2="26" stroke="#6e40c9" stroke-width="1.5" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.4s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="170" cy="26" r="3" fill="#6e40c9" opacity="0">
+      <animate attributeName="cx" values="170;204;204" keyTimes="0;0.33;1" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.28;0.33;1" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect x="208" y="0" width="166" height="52" rx="8" fill="#ffffff" stroke="#8250df" stroke-width="1.2"/>
+    <rect x="208" y="0" width="166" height="52" rx="8" fill="rgba(130,80,223,0.10)"/>
+    <text x="224" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#6e40c9">02 · NEURAL</text>
+    <text x="224" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#1f2328">LLM Intent</text>
+
+    <line x1="376" y1="26" x2="414" y2="26" stroke="#0969da" stroke-width="1.5" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.4s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="378" cy="26" r="3" fill="#0969da" opacity="0">
+      <animate attributeName="cx" values="378;378;412;412" keyTimes="0;0.33;0.66;1" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.38;0.61;0.66;1" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect x="416" y="0" width="174" height="52" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.4">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="416" y="0" width="174" height="52" rx="8" fill="rgba(9,105,218,0.09)"/>
+    <text x="432" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#0969da">03 · SYMBOLIC</text>
+    <text x="432" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#1f2328">C# Pricing</text>
+
+    <line x1="592" y1="26" x2="630" y2="26" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.4s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="594" cy="26" r="3" fill="#1a7f37" opacity="0">
+      <animate attributeName="cx" values="594;594;628" keyTimes="0;0.66;1" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.71;0.95;1" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect x="632" y="0" width="152" height="52" rx="8" fill="#ffffff" stroke="#1f883d" stroke-width="1.2"/>
+    <rect x="632" y="0" width="152" height="52" rx="8" fill="rgba(26,127,55,0.10)"/>
+    <text x="648" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#1a7f37">04 · OUTPUT</text>
+    <text x="648" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#1f2328">Itemised Quote</text>
+  </g>
+</svg>

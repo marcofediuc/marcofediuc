@@ -1,11 +1,42 @@
-<svg width="266" height="130" viewBox="0 0 266 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="portfolio — marco.gl">
-  <rect x="0.5" y="0.5" width="265" height="129" rx="10" fill="#131820" stroke="#262c36" stroke-width="1"/>
-  <rect x="16" y="14" width="58" height="20" rx="10" fill="rgba(56,139,253,0.14)"/>
-  <circle cx="26" cy="24" r="3" fill="#58a6ff"/>
-  <text x="34" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#58a6ff">WEB</text>
-  <path d="M 241 19 L 249 19 L 249 27 M 249 19 L 240 28" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="16" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">portfolio</text>
-  <text x="16" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#8b949e">marco.gl in Next.js &amp; TypeScript.</text>
-  <line x1="16" y1="96" x2="250" y2="96" stroke="#262c36" stroke-width="1"/>
-  <text x="16" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6e7681">marco.gl · Next.js · Tailwind</text>
+<svg width="262" height="148" viewBox="0 0 262 148" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="portfolio — marco.gl">
+  <defs>
+    <clipPath id="cardClip"><rect x="1" y="1" width="260" height="146" rx="11.5"/></clipPath>
+    <linearGradient id="topSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cornerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="261" height="147" rx="12" fill="#131820" stroke="#262c36" stroke-width="1"/>
+  <g clip-path="url(#cardClip)">
+    <circle cx="230" cy="24" r="95" fill="url(#cornerGlow)">
+      <animate attributeName="cx" values="230;190;230" dur="10s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="24;46;24" dur="10s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-140" y="0" width="140" height="2.5" fill="url(#topSheen)">
+      <animate attributeName="x" values="-140;280;280" keyTimes="0;0.55;1" dur="5.2s" begin="1.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="20" y="18" width="58" height="21" rx="10.5" fill="rgba(56,139,253,0.14)"/>
+  <circle cx="30" cy="28.5" r="3" fill="#58a6ff">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" begin="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="38" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#58a6ff">WEB</text>
+
+  <g>
+    <path d="M 234 23 L 242 23 L 242 31 M 242 23 L 233 32" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;1.5 -1.5;0 0;0 0" keyTimes="0;0.14;0.28;1" dur="5.2s" begin="1.4s" repeatCount="indefinite"/>
+  </g>
+
+  <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16.5" font-weight="700" fill="#f0f6fc">portfolio</text>
+  <text x="20" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#8b949e">marco.gl in Next.js &amp; TypeScript.</text>
+
+  <line x1="20" y1="110" x2="242" y2="110" stroke="#262c36" stroke-width="1"/>
+  <text x="20" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6e7681">marco.gl · Next.js · Tailwind</text>
 </svg>
