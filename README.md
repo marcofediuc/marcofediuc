@@ -5,10 +5,34 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.marco.gl"><img src="https://img.shields.io/badge/Portfolio-marco.gl-1f2328?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.marco.gl/cv.pdf"><img src="https://img.shields.io/badge/CV-PDF-512BD4?style=for-the-badge" alt="CV PDF"></a>
-  <a href="https://www.linkedin.com/in/marco-fediuc/"><img src="https://img.shields.io/badge/LinkedIn-marco--fediuc-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://github.com/terabvte/quote-engine"><img src="https://img.shields.io/badge/Case_Study-quote--engine-0969DA?style=for-the-badge" alt="AutoPreventivo Case Study"></a>
+  <a href="https://www.marco.gl">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-portfolio-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cta-portfolio-light.svg">
+      <img alt="Portfolio — marco.gl" src="./assets/cta-portfolio-light.svg" height="32">
+    </picture>
+  </a>
+  <a href="https://www.marco.gl/cv.pdf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-cv-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cta-cv-light.svg">
+      <img alt="CV (PDF)" src="./assets/cta-cv-light.svg" height="32">
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/marco-fediuc/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-linkedin-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cta-linkedin-light.svg">
+      <img alt="LinkedIn" src="./assets/cta-linkedin-light.svg" height="32">
+    </picture>
+  </a>
+  <a href="https://github.com/terabvte/quote-engine">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-case-study-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cta-case-study-light.svg">
+      <img alt="AutoPreventivo Case Study — quote-engine" src="./assets/cta-case-study-light.svg" height="32">
+    </picture>
+  </a>
 </p>
 
 <picture>

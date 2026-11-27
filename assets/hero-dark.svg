@@ -14,51 +14,30 @@
       <stop offset="100%" stop-color="#6e40c9"/>
     </linearGradient>
     <radialGradient id="auroraA" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.24"/>
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="auroraB" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.20"/>
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <style>
-    .bar-slide { animation: slideBar 6s linear infinite; }
-    .aurora-drift-a { animation: driftA 9s ease-in-out infinite alternate; }
-    .aurora-drift-b { animation: driftB 11s ease-in-out infinite alternate; }
-    .flow { stroke-dasharray: 5 5; animation: dashFlow 1.4s linear infinite; }
-    .pulse-dot { animation: statusPulse 2.4s ease-in-out infinite; }
-    .core-glow { animation: borderBreath 3.2s ease-in-out infinite; }
-    .packet-1 { animation: travel 3.6s ease-in-out infinite; }
-    .packet-2 { animation: travel 3.6s ease-in-out infinite; animation-delay: 1.2s; opacity: 0; }
-    .packet-3 { animation: travel 3.6s ease-in-out infinite; animation-delay: 2.4s; opacity: 0; }
-    @keyframes slideBar { from { transform: translateX(0px); } to { transform: translateX(-840px); } }
-    @keyframes driftA { 0% { transform: translate(0px, 0px); } 100% { transform: translate(-75px, 28px); } }
-    @keyframes driftB { 0% { transform: translate(0px, 0px); } 100% { transform: translate(65px, -24px); } }
-    @keyframes dashFlow { to { stroke-dashoffset: -20; } }
-    @keyframes statusPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes borderBreath { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: 0.45; } }
-    @keyframes travel {
-      0% { transform: translateX(0px); opacity: 0; }
-      15% { opacity: 1; }
-      85% { opacity: 1; }
-      100% { transform: translateX(30px); opacity: 0; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .bar-slide, .aurora-drift-a, .aurora-drift-b, .flow, .pulse-dot, .core-glow, .packet-1, .packet-2, .packet-3 {
-        animation: none;
-      }
-    }
-  </style>
 
   <rect x="0.5" y="0.5" width="839" height="195" rx="12" fill="#131820" stroke="#262c36" stroke-width="1"/>
   <g clip-path="url(#heroClip)">
     <rect x="1" y="1" width="838" height="194" fill="url(#dots)" opacity="0.85"/>
-    <circle cx="710" cy="36" r="210" fill="url(#auroraA)" class="aurora-drift-a"/>
-    <circle cx="520" cy="145" r="190" fill="url(#auroraB)" class="aurora-drift-b"/>
-    <g class="bar-slide">
+    <circle cx="710" cy="36" r="210" fill="url(#auroraA)">
+      <animate attributeName="cx" values="710;625;710" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="36;68;36" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="145" r="190" fill="url(#auroraB)">
+      <animate attributeName="cx" values="520;595;520" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="145;112;145" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <g>
       <rect x="0" y="0" width="840" height="3.5" fill="url(#topFlow)"/>
       <rect x="840" y="0" width="840" height="3.5" fill="url(#topFlow)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-840 0" dur="6s" repeatCount="indefinite"/>
     </g>
   </g>
 
@@ -67,7 +46,9 @@
 
   <g transform="translate(566, 36)">
     <rect x="0" y="0" width="240" height="28" rx="14" fill="#161b22" stroke="#262c36" stroke-width="1"/>
-    <circle cx="15" cy="14" r="3.5" fill="#3fb950" class="pulse-dot"/>
+    <circle cx="15" cy="14" r="3.5" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
     <text x="27" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#c9d1d9">AutoPreventivo · Neuro-Symbolic</text>
   </g>
 
@@ -78,24 +59,41 @@
     <text x="16" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#6e7681">01 · INPUT</text>
     <text x="16" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">Free-text</text>
 
-    <line x1="168" y1="24" x2="202" y2="24" stroke="#a371f7" stroke-width="1.5" class="flow"/>
-    <circle cx="170" cy="24" r="2.8" fill="#a371f7" class="packet-1"/>
+    <line x1="168" y1="24" x2="202" y2="24" stroke="#a371f7" stroke-width="1.5" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.4s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="170" cy="24" r="2.8" fill="#a371f7" opacity="0">
+      <animate attributeName="cx" values="170;200;200" keyTimes="0;0.33;1" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.28;0.33;1" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
 
     <rect x="204" y="0" width="168" height="48" rx="8" fill="#161b22" stroke="#6e40c9" stroke-width="1.2"/>
     <rect x="204" y="0" width="168" height="48" rx="8" fill="rgba(137,87,229,0.14)"/>
     <text x="220" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#a371f7">02 · NEURAL</text>
     <text x="220" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">LLM Intent</text>
 
-    <line x1="374" y1="24" x2="408" y2="24" stroke="#58a6ff" stroke-width="1.5" class="flow"/>
-    <circle cx="376" cy="24" r="2.8" fill="#58a6ff" class="packet-2"/>
+    <line x1="374" y1="24" x2="408" y2="24" stroke="#58a6ff" stroke-width="1.5" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.4s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="376" cy="24" r="2.8" fill="#58a6ff" opacity="0">
+      <animate attributeName="cx" values="376;376;406;406" keyTimes="0;0.33;0.66;1" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.38;0.61;0.66;1" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
 
-    <rect x="410" y="0" width="176" height="48" rx="8" fill="#161b22" stroke="#1f6feb" stroke-width="1.4" class="core-glow"/>
+    <rect x="410" y="0" width="176" height="48" rx="8" fill="#161b22" stroke="#1f6feb" stroke-width="1.4">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
     <rect x="410" y="0" width="176" height="48" rx="8" fill="rgba(56,139,253,0.14)"/>
     <text x="426" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#58a6ff">03 · SYMBOLIC</text>
     <text x="426" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">C# Pricing</text>
 
-    <line x1="588" y1="24" x2="622" y2="24" stroke="#3fb950" stroke-width="1.5" class="flow"/>
-    <circle cx="590" cy="24" r="2.8" fill="#3fb950" class="packet-3"/>
+    <line x1="588" y1="24" x2="622" y2="24" stroke="#3fb950" stroke-width="1.5" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.4s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="590" cy="24" r="2.8" fill="#3fb950" opacity="0">
+      <animate attributeName="cx" values="590;590;620" keyTimes="0;0.66;1" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.71;0.95;1" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
 
     <rect x="624" y="0" width="148" height="48" rx="8" fill="#161b22" stroke="#238636" stroke-width="1.2"/>
     <rect x="624" y="0" width="148" height="48" rx="8" fill="rgba(63,185,80,0.14)"/>
