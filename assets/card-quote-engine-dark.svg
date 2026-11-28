@@ -38,5 +38,5 @@
   <text x="20" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#8b949e">Neuro-symbolic architecture &amp; API docs.</text>
 
   <line x1="20" y1="110" x2="242" y2="110" stroke="#262c36" stroke-width="1"/>
-  <text x="20" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6e7681">terabvte/quote-engine</text>
+  <text x="20" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6e7681">marcofediuc/quote-engine</text>
 </svg>
